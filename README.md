@@ -2,8 +2,6 @@
 
 MyMusic is a modern, native Android music streaming application built entirely with Kotlin and Jetpack Compose. It follows Material 3 design guidelines to provide a clean, cohesive user interface. The app supports online streaming, local caching, offline downloads, and playlist management.
 
-[Insert Demo Video Here]
-
 ## Screenshots
 
 | Home Screen | Player UI | Search | Settings |
